@@ -1,0 +1,31 @@
+.navbar {
+  background-color: #3367d6;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  justify-content: space-around;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+}
+
+.search-logo {
+  padding: 8px;
+  border: 0.5px solid #ececec;
+  border-top-left-radius: 7px;
+  border-bottom-left-radius: 7px;
+}
+
+.input {
+  background-color: #264a9c;
+  width: 50vw;
+  padding: 10px;
+  border: 0.5px solid #ececec;
+  outline: none;
+  color: white;
+  border-top-right-radius: 7px;
+  border-bottom-right-radius: 7px;
+  font-size: 17px;
+}

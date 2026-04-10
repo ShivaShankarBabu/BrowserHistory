@@ -1,0 +1,46 @@
+.each-history {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+.history {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.time-accessed {
+  color: #475569;
+}
+
+.history-logo {
+  width: 30px;
+  margin-left: 30px;
+}
+
+.title-url {
+  display: flex;
+  gap: 20px;
+}
+.title {
+}
+.domain-url {
+  color: #475569;
+}
+
+.button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 577px) {
+  .title-url p {
+    margin: 0;
+  }
+  .title-url {
+    flex-direction: column;
+    gap: 0;
+  }
+}
